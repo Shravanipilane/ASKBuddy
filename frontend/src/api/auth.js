@@ -9,7 +9,9 @@
 //   2. Change the two paths below ('/auth/login' and '/auth/signup') to match your routes.
 //   3. Make sure FastAPI allows our address with CORS (http://localhost:5173).
 
-const API_URL = "";
+import { API_ORIGIN_URL } from "./config";
+
+const API_URL = API_ORIGIN_URL;
 
 async function request(path, body) {
     let res;

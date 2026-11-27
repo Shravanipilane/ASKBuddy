@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import TopNav from "../components/TopNav";
 import { logout as signOut } from "../api/auth";
+import { API_BASE } from "../api/config";
 
 // Colour of the small message under each button
 const noteColor = { "": "text-muted", ok: "font-semibold text-mint-ink", bad: "font-semibold text-red-700" };
@@ -74,7 +75,7 @@ export default function Settings() {
 
             setSpNote({ text: "Buddy is speaking...", kind: "" });
 
-            const res = await fetch("/api/voice/speak", {
+            const res = await fetch(`${API_BASE}/voice/speak`, {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"

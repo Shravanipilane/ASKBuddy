@@ -1,7 +1,8 @@
 
 import { getToken } from "./auth";
+import { API_BASE } from "./config";
 
-const BASE = "/api";
+const BASE = API_BASE;
 
 async function apiRequest(path, options = {}) {
     const token = getToken();
