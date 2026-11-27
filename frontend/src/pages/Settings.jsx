@@ -194,10 +194,18 @@ export default function Settings() {
         <div className="min-h-screen w-full bg-surface">
             <TopNav />
 
-            <div className="relative overflow-hidden bg-gradient-to-b from-primary-soft via-surface to-surface px-6 pb-12 pt-24 sm:px-10 sm:pt-28">
-                <span aria-hidden="true" className="pointer-events-none absolute -bottom-16 -right-10 h-64 w-64 rounded-full bg-coral/10" />
+            
+                <div className="relative min-h-[calc(100vh-72px)] overflow-hidden bg-gradient-to-b from-primary-soft via-surface to-surface px-6 pb-12 pt-16 sm:px-10 sm:pt-20">
 
-                <div className="relative mx-auto flex w-full max-w-[640px] flex-col gap-6 motion-safe:animate-fade-up">
+                    {/* Decorative background - matching Hub */}
+                    <span aria-hidden="true" className="pointer-events-none absolute left-10 top-10 text-5xl opacity-20 motion-safe:animate-float">📖</span>
+                    <span aria-hidden="true" className="pointer-events-none absolute left-[22%] top-24 text-2xl opacity-30 motion-safe:animate-float">✨</span>
+                    <span aria-hidden="true" className="pointer-events-none absolute right-10 top-10 text-5xl opacity-20 motion-safe:animate-float">💡</span>
+                    <span aria-hidden="true" className="pointer-events-none absolute -bottom-10 -left-10 h-56 w-56 rounded-full bg-primary/10 motion-safe:animate-float" />
+                    <span aria-hidden="true" className="pointer-events-none absolute -bottom-16 -right-10 h-64 w-64 rounded-full bg-coral/10 motion-safe:animate-float" />
+
+                    <div className="relative mx-auto flex w-full max-w-[1200px] flex-col gap-6 motion-safe:animate-fade-up">
+
                     <Link to="/hub" className="font-semibold text-muted hover:text-primary">
                         ← Back to Hub
                     </Link>
