@@ -1,3 +1,4 @@
+
 # Needs Python 3.12 (the KittenTTS voice package does not install on 3.13 or newer)
 pymupdf
 chromadb
@@ -13,3 +14,8 @@ sounddevice
 pytest
 httpx
 kittentts @ https://github.com/KittenML/KittenTTS/releases/download/0.8.1/kittentts-0.8.1-py3-none-any.whl
+
+sqlalchemy
+pymysql
+PyJWT
+pwdlib[argon2]
