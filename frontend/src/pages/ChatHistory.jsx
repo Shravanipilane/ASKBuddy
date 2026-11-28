@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { getToken } from "../api/auth";
+import { API_BASE } from "../api/config";
 
 /* ASKBuddy Chat History (Tailwind). Same loading and opening logic as before.
    New: ASKBuddy colours, rename, pin, streak, copy answer, page sources.
@@ -223,7 +224,7 @@ export default function ChatHistory() {
     setLoading(true);
     setError("");
     try {
-      const response = await fetch("/api/history", { headers: authHeaders() });
+      const response = await fetch(`${API_BASE}/history`, { headers: authHeaders() });
       if (!response.ok) throw new Error("Could not load chat history");
       const data = await response.json();
       setChats(Array.isArray(data) ? data : data.chats || data.history || []);
@@ -243,7 +244,7 @@ export default function ChatHistory() {
     setEditingId(null);
     setMsgSearch("");
     try {
-      const response = await fetch(`/api/history/${id}`, { headers: authHeaders() });
+      const response = await fetch(`${API_BASE}/history/${id}`, { headers: authHeaders() });
       if (!response.ok) throw new Error("Could not load conversation");
       setSelectedChat(await response.json());
     } catch (err) {
@@ -265,7 +266,7 @@ export default function ChatHistory() {
 
     apply(title); // show the new name straight away
     try {
-      const response = await fetch(`/api/history/${id}`, {
+      const response = await fetch(`${API_BASE}/history/${id}`, {
         method: "PATCH",
         headers: { "Content-Type": "application/json", ...authHeaders() },
         body: JSON.stringify({ title }),

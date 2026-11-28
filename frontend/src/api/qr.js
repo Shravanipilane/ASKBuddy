@@ -1,5 +1,6 @@
-// Talks to the backend QR route: POST /qr/resolve
-const BASE = "/api"; // Vite removes "/api" and forwards to FastAPI (same as api/ask.js)
+import { API_BASE } from "./config";
+
+const BASE = API_BASE;
 
 export async function resolveQr(code) {
     let res;

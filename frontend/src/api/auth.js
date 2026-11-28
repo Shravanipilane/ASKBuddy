@@ -354,6 +354,7 @@
 //   2. Change the two paths below ('/auth/login' and '/auth/signup') to match your routes.
 //   3. Make sure FastAPI allows our address with CORS (http://localhost:5173).
 
+<<<<<<< HEAD
 // const API_URL = "";
 
 // // Set to true when your FastAPI route PUT /auth/me is ready.
@@ -499,6 +500,11 @@
 // Make sure FastAPI allows our address with CORS (http://localhost:5173).
 
 const API_URL = "";
+=======
+import { API_ORIGIN_URL } from "./config";
+
+const API_URL = API_ORIGIN_URL;
+>>>>>>> 9814ddd4555cb98a2a6f5cb3a06e5c0d44482179
 
 // The backend routes PUT /auth/me and PUT /auth/password are ready, so this is true.
 // Set it to false to go back to saving profile changes only in the browser.

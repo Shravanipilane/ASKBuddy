@@ -385,7 +385,7 @@ import Avatar from "../components/Avatar";
 import TopNav from "../components/TopNav";
 import { askQuestion, transcribeAudio } from "../api/ask";
 import { speak, stopSpeaking } from "../api/speakStream";
-import MathText from "../components/MathText";
+import MathText from "../components/Mathtext.jsx";
 
 // The second line under "Hey, I'm your Buddy!" — a different one each time the page opens.
 const greetings = [

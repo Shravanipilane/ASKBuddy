@@ -3,8 +3,9 @@
 // If the new streaming route fails for any reason, it falls back to the old
 // speak() from ask.js, so Listen always keeps working.
 import { speak as legacySpeak, stopSpeaking as legacyStop } from "./ask";
+import { API_BASE } from "./config";
 
-const BASE = "/api";
+const BASE = API_BASE;
 
 let current = null; // the speech that is playing right now
 
