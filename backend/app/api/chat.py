@@ -1,4 +1,5 @@
 
+
 from fastapi import APIRouter, Depends
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
@@ -17,6 +18,7 @@ class AskRequest(BaseModel):
     name: str | None = Field(default=None, max_length=40)
     subject: str | None = None
     std: int | None = None
+    part: int | None = None          # NEW: books with two parts (Physics Part 1 / Part 2)
     chapter: int | None = None
 
 
@@ -39,6 +41,7 @@ def ask(
     scope = {
         "subject": req.subject,
         "std": req.std,
+        "part": req.part,            # NEW
         "chapter": req.chapter
     }
 
